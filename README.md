@@ -12,6 +12,8 @@
 | [motion-pptx-studio](motion-pptx-studio/SKILL.md) | Available | v6.22.0 principle-based PowerPoint decks: ManimGX and Anatomy are mandatory, install first, and never fall back silently. Codex sample decks are in [samples/](motion-pptx-studio/samples/). |
 | [heritage-visual-research](heritage-visual-research/SKILL.md) | Available | Sourced facts, true/wrong motif lists, anatomy checks and licensed images for cultural topics. |
 | [presentation-speech-craft](presentation-speech-craft/SKILL.md) | Available | Hook, anchor phrase, pauses, circular close, word budget and a speaker-script document. |
+| [deterministic-codebase](deterministic-codebase/SKILL.md) | Available | 7-layer deterministic engineering stack (Rust, Go, TypeScript, Python/ML/Audio) enforcing invariants through code, static analysis, tests, formal methods, DST and CI instead of prose rules. |
+| [nobel-frontier-research](nobel-frontier-research/SKILL.md) | Available | Autonomous frontier research, genuine invention, absolute scientific integrity (zero sugarcoating, zero leakage, prior-art audits, league separation, failure ledgers) and ready-to-use prompt templates (incl. Đề 18 Audio). |
 
 Read [SKILL.md](contest-code-quality/SKILL.md) for the workflow and [command-evidence.md](contest-code-quality/references/command-evidence.md) before running a reviewed project manifest. The helper uses Python's standard library and already installed runtimes; no fixed model or agent team is required.
 
@@ -80,6 +82,36 @@ v5 gates, the design genome, the router, the style-pack library, and the test su
 ## Presentation speech craft
 
 [Presentation Speech Craft](presentation-speech-craft/SKILL.md) writes the spoken track: a hook, an anchor phrase, marked pauses, a circular close, a word budget and a speaker-script document. It can time a deck that was built elsewhere. The lesson template is [templates/lessons.md](presentation-speech-craft/templates/lessons.md).
+
+## Deterministic codebase
+
+[Deterministic Codebase](deterministic-codebase/SKILL.md) applies the 7-layer Inverse Pyramid of Corrections (Codebase Shape → Static Analysis → Testing → Formal Methods → Runtime & DST → Feedback Loop → Agent Judgment) so repositories govern themselves through deterministic mechanisms rather than prose rules. It includes language playbooks for [Rust, Go and TypeScript](deterministic-codebase/references/rust-go-ts-playbook.md) and [Python, ML and Audio](deterministic-codebase/references/python-ml-audio-playbook.md).
+
+Primary-source patterns are attributed in the skill and playbooks (Lauren Tan's 7-layer deterministic engineering stack, Ousterhout, TigerStyle, Alexis King, Kleppmann, and canonical open-source repos). Third-party tools and binaries are not bundled; installing this skill does not by itself verify a target repository until its compiler, linter, boundary, contract, differential, and CI gates are implemented and executed. No repository-wide license grant is added.
+
+## Nobel frontier research
+
+[Nobel Frontier Research](nobel-frontier-research/SKILL.md) packages an autonomous discovery-to-publication research workflow paired with absolute scientific integrity: treating top venues (NeurIPS, ICML, ICLR, IEEE T-RO, IJRR, Interspeech, ICASSP, Q1/A*) as checkpoints toward genuine breakthroughs and lasting contributions to humanity while strictly enforcing zero sugarcoating, zero data leakage, strict league separation, mandatory prior-art audits, chronological failure ledgers (`decisions.tsv`), four-perspective adversarial self-critique, double-blind naming, and honest limitation boundaries.
+
+It includes [scientific integrity go/no-go gates](nobel-frontier-research/references/scientific-integrity-gates.md) and ready-to-copy Vietnamese/English [prompt templates](nobel-frontier-research/references/prompt-templates.md) — including a general frontier research kickoff prompt, a dedicated **Đề 18 Audio** worked playbook (voice/timbre consistency, mid-training, zero-leakage speaker splits, SECS/UTMOS/PESQ/STOI/WER/F0-RMSE/RTF/TTFA/p99.9 metrics, streaming-vs-offline differential tests, and OOD stress suites), a hostile Reviewer #2 self-audit prompt, and a publication/HTML-report prompt.
+
+This package is an instruction, verification-gate, and prompt-template layer. Installing or pasting these prompts does not establish code correctness, experimental reproducibility, scientific novelty, or peer-reviewed publication readiness; actual executed code, locked benchmark artifacts, reproducible measurements, and independent review establish every scientific claim. No repository-wide license grant is added.
+
+### Quick install for research & Đề 18 Audio
+
+```bash
+git clone https://github.com/meiiie/meiiie_skillls.git
+cd meiiie_skillls
+
+# Antigravity / Codex (personal, or .agents/skills/ inside a project repo)
+cp -r deterministic-codebase nobel-frontier-research ~/.agents/skills/
+# Claude Code
+cp -r deterministic-codebase nobel-frontier-research ~/.claude/skills/
+# Cursor
+cp -r deterministic-codebase nobel-frontier-research ~/.cursor/skills/
+```
+
+For quick copy-paste prompts without installing skill folders (including the **Đề 18 Audio** master prompt), open [nobel-frontier-research/references/prompt-templates.md](nobel-frontier-research/references/prompt-templates.md).
 
 ## Install these three skills
 
